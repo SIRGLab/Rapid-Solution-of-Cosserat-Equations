@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosserat-observer"
+version = "1.0.0"
+description = "Rapid solution of Cosserat rod equations via a nonlinear partial observer"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["numpy>=1.20"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.5"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["cosserat_observer"]
